@@ -1,7 +1,7 @@
 {
-  "surum": "1.3.1",
-  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.3.1/MasipYazdirmaAjani.exe",
-  "sha256": "84831678a6d75067ee0d1cd8c56ce283380ad4a5800a815d94ecb67e3e8d0e80",
-  "notlar": "Kesme komutu en uyumlu kısmi kesime (GS V 1) çevrildi; sesli uyarı kesimden sonra gönderilir. Posbank A7 gibi yazıcılarda otomatik kesme.",
-  "tarih": "2026-10-23T15:32:06.998Z"
+  "surum": "1.4.0",
+  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.4.0/MasipYazdirmaAjani.exe",
+  "sha256": "16a72cc177c2c0d67b7cf4dfda8fe61e86aaa1ef03d6b55cedb5d34d408aa10d",
+  "notlar": "Sırada 3 saatten (ayarlanabilir) uzun bekleyen fiş kendiliğinden basılmaz. Bilgisayarın güç ayarları ve uykuları Yazıcılar ekranına bildirilir; ekrandan prizdeyken uyku kapatılabilir.",
+  "tarih": "2026-11-01T21:19:19.790Z"
 }
