@@ -1,7 +1,7 @@
 {
-  "surum": "1.4.0",
-  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.4.0/MasipYazdirmaAjani.exe",
-  "sha256": "16a72cc177c2c0d67b7cf4dfda8fe61e86aaa1ef03d6b55cedb5d34d408aa10d",
-  "notlar": "Sırada 3 saatten (ayarlanabilir) uzun bekleyen fiş kendiliğinden basılmaz. Bilgisayarın güç ayarları ve uykuları Yazıcılar ekranına bildirilir; ekrandan prizdeyken uyku kapatılabilir.",
-  "tarih": "2026-11-01T21:19:19.790Z"
+  "surum": "1.5.0",
+  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.5.0/MasipYazdirmaAjani.exe",
+  "sha256": "7a671f92a4850f028b3c32af01ac5fdb61448813a57e8e8bdcad5c2878a41757",
+  "notlar": "Windows Sürücüsü (GDI) sessiz baskı desteği: Argox PPLA/PPLB, Zebra, Brother ve tüm USB yazıcılar",
+  "tarih": "2026-12-16T10:39:37.726Z"
 }
