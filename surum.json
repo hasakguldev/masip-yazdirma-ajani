@@ -1,7 +1,7 @@
 {
-  "surum": "1.5.0",
-  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.5.0/MasipYazdirmaAjani.exe",
-  "sha256": "7a671f92a4850f028b3c32af01ac5fdb61448813a57e8e8bdcad5c2878a41757",
-  "notlar": "Windows Sürücüsü (GDI) sessiz baskı desteği: Argox PPLA/PPLB, Zebra, Brother ve tüm USB yazıcılar",
-  "tarih": "2026-12-16T10:39:37.726Z"
+  "surum": "1.6.0",
+  "indir": "https://github.com/hasakguldev/masip-yazdirma-ajani/releases/download/v1.6.0/MasipYazdirmaAjani.exe",
+  "sha256": "dc979c8894cd810fae5a69277800d99a5fd0089c775688482c5e820293c29f4a",
+  "notlar": "Eşleştirmede makine parmak izi (yalnız özet gönderilir). Açılışta yalnız bu bilgisayarın yarıda kalan işleri geri alınır. Boştayken takılan iş taraması yapılmaz, daha az veri okunur. Uyarlanır canlılık sinyali HQ ayarıyla açılır (varsayılan kapalı).",
+  "tarih": "2026-12-17T23:15:13.250Z"
 }
